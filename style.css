@@ -24,8 +24,6 @@ nav{
     display: flex;
     align-items: center;
     justify-content: space-between;
-   
-  
 }
 
 .logo{
@@ -90,4 +88,22 @@ nav ul li:first-child::after{
 .header-text p{
     font-size: 15px;
     color: #929baa;
+}
+.about{
+    width: 300px;
+    position: relative;
+  top: 200px;
+  left: 0px;
+}
+/* -------------about------------ */
+#about{
+    padding: 80px 0px;
+    color: #ababab;
+    position: relative;
+    top: 100px;
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
 }
