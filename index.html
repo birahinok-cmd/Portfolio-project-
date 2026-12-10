@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <title>Portfolio</title>
 </head>
@@ -12,53 +15,304 @@
          <div id="header">
             <div class="container">
                
-                <nav>
+                <nav class="main-nav" aria-label="Main navigation">
                     <img src="images/logo.jpg" alt="" class="logo" >
-                     <ul >
-                        <li><a href="#">Home</a></li>
-                        <li><a href="#">About</a></li>
-                        <li><a href="#">Services</a></li>
-                        <li><a href="#">Portfolio</a></li>
-                        <li><a href="#">Contact</a></li>
+                    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+                        <i class="bx bx-menu" aria-hidden="true"></i>
+                    </button>
+                     <ul id="primary-navigation">
+                        <li class="drawer-header">
+                            <span>Menu</span>
+                            <button class="drawer-close" type="button" aria-label="Close navigation">
+                                <i class="bx bx-x" aria-hidden="true"></i>
+                            </button>
+                        </li>
+                        <li><a href="#header">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#Services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
                      </ul>
                 </nav>
+                <button class="nav-overlay" type="button" aria-label="Close navigation" aria-hidden="true" tabindex="-1"></button>
               <div class="header-text">
                 <h1>Hi,I'm Bira Teferi. <br>
                     <span>I build things for <br>
                         the web.</span>
                 </h1>
-                <p>i am passionate and creative Web developer who loves building <br>modern Website. I'm always working to improve my skills and <br> create meaningful digital experiences.</p>
+                <p>I a'm passionate and creative Web developer student who loves  <br>building modern Website. I'm always working to improve my skills  <br>and create meaningful digital experiences.</p>
               </div>
+            </div>
+         </div>
               <!-- ------------------about----------------- -->
 
               <div id="about">
                 <div class="container">
                     <div class="row">
                         <div class="about-col-1">
-                            <img src="images/about.jpg" alt="" class="about">
+                            <img src="images/about.jpg" alt="" class="about"  >
                         </div>
                         <div class="about-col-2">
                             <h1 class="sub-title">About Me </h1>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                                 Ipsam quasi deleniti laborum ipsa dolor minima. Aliquam 
-                                 suscipit quod, ducimus doloribus maxime incidunt voluptatibus 
-                                 veniam dolores molestiae! Architecto nesciunt amet ad?</p>
+                            <p>My name is Bira Teferi, and I am a student with a strong interest in technology
+                                 and innovation. I enjoy exploring the world of programming, discovering new ideas,
+                                  and challenging myself to learn new things. I believe in continuous learning, 
+                                  creativity, and personal growth. I am currently on a journey of developing my 
+                                  knowledge and building a strong foundation for my future career in technology.</p>
                                  <div class="tab-titles">
-                                    <p class="tab-links active-link">Skills</p>
-                                    <p class="tab-links">Experiences</p>
-                                    <p class="tab-links">Education</p>
+                                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                                    <p class="tab-links" onclick="opentab('experience')">Education</p>
+                                    <p class="tab-links" onclick="opentab('education')">Experience</p>
                                  </div>
-                                 <div class="tab-contents">
+                                 <div class="tab-content-container">
+                                 <div class="tab-contents active-tab" id="skills">
                                     <ul>
-                                        <li><span>UI/UX</span> <br>Designing web app</li>
-                                        <li><span>Web Development</span> <br>Designing web app</li>
-                                        <li><span>App Development</span> <br>Designing web app</li>
+                                        <li><span>Web Design</span> <br> . Designing clean and user-friendly Websites. <br>. Understanding HTML and CSS</li>
+                                        <li><span>Java</span> <br>. Understanding of Object-Oriented programming  <br>. Developing simple Java applications</li>
+                                        <li><span>C++</span> <br>. Understanding of variables ,loops ,functions, and classes <br>. Practicing logical thinking and problem-solving </li>
                                     </ul>
                                  </div>
+                                 <div class="tab-contents" id="education">
+                                         <ul>
+                                           
+                                            <li> <br>. Building personal portfolio website <br>. building simple website <br>. building simple systems using Java and C++ </li>
+
+                 
+                                            
+                                      </ul>
+                                 </div>
+                                 
+                                 <div class="tab-contents" id="experience">
+                                         <ul>
+                                            <li><span>2025-Programming Practices </span> <br>. learining Java and C++ Programming <br>. Practicing Object-Oriented programming concepts</li>
+                                            <li><span>2026-Web Design and Development  </span> <br>. Building personal portfolio website <br>. Practicing HTML and CSS </li>
+
+                                            <li><span>Present</span> <br>. Learning Javascript and building some projects <br>. Improving logical thinking and problem-solving skills</li>
+                                            
+                                      </ul>
+                                 </div>
+                                 </div>
+                                 
                         </div>
                     </div>
                 </div>
               </div>
+              <!-- --------SERVICSES-------- -->
+                 <div id="Services">
+                    <div class="container">
+                          <h1 class="sub-title" id="sub-title"> My Skills </h1>
+                          <div class="services-list">
+                            <div>
+                                <h2>web Design</h2>
+                                <p>
+                                    I  build simple static website using HTML and CSS  . I am also learning JavaScript to add interactivity and dynamic features to my web pages.           
+                                </p>
+                                <a href="#">learn more</a>
+                            </div>
+                            <div>
+                                <h2>Java</h2>
+                                <p>
+                                   I have a begginer knowledge of Java programming language and I can write simple programs and understand the basic concepts of object-oriented programming.
+                                </p>
+                                <a href="#">learn more</a>
+                            </div>
+                            <div>
+                                <h2>C++</h2>
+                                <p>
+                                    I have a basic understanding of C++ programming language and I can write simple programs and understand the fundamental concepts of C++ programming.
+                                </p>
+                                <a href="#">learn more</a>
+                            </div>
+                          </div>
+                    </div>
+                 </div>
+                 <!-- -------portfolio------- -->
+                  <div id="portfolio">
+                    <div class="container">
+                        <h1 class="sub-title"> My works</h1>
+                        <div class="work-list">
+                           <div class="work">
+                            <img src="images/logo.jpg" >
+                            <div class="layer">
+                                <h3>social </h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. </p>
+                                <!-- <a href="#">59min</a> -->
+                            </div>
+                           </div>
+                            <div class="work">
+                            <img src="images/java.jpg" >
+                            <div class="layer">
+                                <h2>AMU Water Management System</h2>
+                                <p> Amu Water Management System is a Java-based application developed to simplify water customer management and billing operations. It allows users to register new customers, update customer information, delete customer records, view registered customers, and calculate water bills based on meter readings and customer types.</p>
+                                <!-- <a href="#">59min</a> -->
+                            </div>
+                           </div>
+                            <div class="work">
+                            <img src="images/C++.jpg" >
+                            <div class="layer">
+                                <h3>online app</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. </p>
+                                <!-- <a href="#">59min</a> -->
+                            </div>
+                           </div>
+                        </div>
+                        <a href="#" class="btn"> see more</a>
+                    </div>
+                  </div>
+<!-- ---------------------contact ----------- -->
+ <div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">contact me</h1>
+                <!-- add icon later 1hour 17min  -->
+                <p>contact@example.com</p>
+                <p>0123456789</p>
+                <div class="social-icon">
+                    <!-- later add social media icon after you download it 2 hour 13min -->
+                    <a href=""></a>
+                </div>
+                <!-- add download cv button later  -->
+            </div>
+            <div class="contact-right">
+                <form >
+                    <input type="text" name="Name" placeholder="your Name" required> 
+                    <input type="email" name="email" placeholder="your Email" required>
+                     <textarea name="Message" rows="6" placeholder="your Message"></textarea>
+                     <button type="submit" class="btn btn2">submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p> copyright made with by easy tutorails </p>
+    </div>
+ </div>
+
+
+
+
+
+              <script>
+
+                 var tablinks=document.getElementsByClassName("tab-links");   
+                  var tabcontents=document.getElementsByClassName("tab-contents");
+
+                    function opentab(tabname){
+                        for(  tablink of tablinks){
+                            tablink.classList.remove("active-link");
+                        }
+                            for(  tabcontent of  tabcontents){
+                           tabcontent.classList.remove("active-tab");
+                        }
+                    
+                       event.currentTarget.classList.add("active-link");
+                        document.getElementById(tabname).classList.add("active-tab");
+                        
+                       }
+
+                    var nav = document.querySelector(".main-nav");
+                    var menuToggle = document.querySelector(".menu-toggle");
+                    var menuIcon = menuToggle.querySelector("i");
+                    var navOverlay = document.querySelector(".nav-overlay");
+                    var drawerClose = document.querySelector(".drawer-close");
+                    var primaryNavigation = document.getElementById("primary-navigation");
+
+                    function closeNavigation(returnFocus){
+                         nav.classList.remove("nav-open");
+                         document.body.classList.remove("nav-open");
+                         menuToggle.setAttribute("aria-expanded", "false");
+                         menuToggle.setAttribute("aria-label", "Open navigation");
+                         menuIcon.classList.replace("bx-x", "bx-menu");
+                         navOverlay.setAttribute("aria-hidden", "true");
+                         if(returnFocus){
+                             menuToggle.focus();
+                         }
+                    }
+
+                    function openNavigation(){
+                         nav.classList.add("nav-open");
+                         document.body.classList.add("nav-open");
+                         menuToggle.setAttribute("aria-expanded", "true");
+                         menuToggle.setAttribute("aria-label", "Close navigation");
+                         menuIcon.classList.replace("bx-menu", "bx-x");
+                         navOverlay.setAttribute("aria-hidden", "false");
+                         drawerClose.focus();
+                    }
+
+                    menuToggle.addEventListener("click", openNavigation);
+                    drawerClose.addEventListener("click", function(){
+                         closeNavigation(true);
+                    });
+                    navOverlay.addEventListener("click", function(){
+                         closeNavigation(true);
+                    });
+
+                    primaryNavigation.querySelectorAll("a").forEach(function(link){
+                         link.addEventListener("click", function(){
+                             closeNavigation(true);
+                         });
+                    });
+
+                    document.addEventListener("keydown", function(e){
+                         if(!document.body.classList.contains("nav-open")){
+                             return;
+                         }
+
+                         if(e.key === "Escape"){
+                             closeNavigation(true);
+                             return;
+                         }
+
+                         if(e.key === "Tab"){
+                             var focusableItems = primaryNavigation.querySelectorAll("button, a");
+                             var firstItem = focusableItems[0];
+                             var lastItem = focusableItems[focusableItems.length - 1];
+
+                             if(e.shiftKey && document.activeElement === firstItem){
+                                 e.preventDefault();
+                                 lastItem.focus();
+                             }else if(!e.shiftKey && document.activeElement === lastItem){
+                                 e.preventDefault();
+                                 firstItem.focus();
+                             }
+                         }
+                    });
+
+                    var navSectionIds = ["about", "Services", "portfolio", "contact"];
+                    var navLinks = Array.from(primaryNavigation.querySelectorAll("a"));
+
+                    function updateActiveNavLink(){
+                         var activeId = "header";
+                         var activationLine = window.innerHeight * 0.3;
+
+                         navSectionIds.forEach(function(id){
+                             var section = document.getElementById(id);
+                             if(section && section.getBoundingClientRect().top <= activationLine){
+                                 activeId = id;
+                             }
+                         });
+
+                         if(window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2){
+                             activeId = "contact";
+                         }
+
+                         navLinks.forEach(function(link){
+                             var isActive = link.getAttribute("href") === "#" + activeId;
+                             link.classList.toggle("active-section", isActive);
+                             if(isActive){
+                                 link.setAttribute("aria-current", "location");
+                             }else{
+                                 link.removeAttribute("aria-current");
+                             }
+                         });
+                    }
+
+                    window.addEventListener("scroll", updateActiveNavLink, {passive: true});
+                    window.addEventListener("resize", updateActiveNavLink);
+                    window.addEventListener("load", updateActiveNavLink);
+                    updateActiveNavLink();
+                   </script>
              
 </body>
 </html>
