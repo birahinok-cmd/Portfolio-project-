@@ -100,6 +100,7 @@ nav ul li :first-child a{
     font-weight: 750;
     line-height: 1.1;
     color:#f5f5f5 ;
+    margin-bottom: 15px;
 }
 .header-text h1 span{
     background: linear-gradient(90deg,#30c9e9,#bd63d9);
@@ -131,7 +132,7 @@ nav ul li :first-child a{
 .about{
     width: 400px;
     position: relative;
-    top: 30px;
+    top: 10px;
      left: 0px;
 }
 /* -------------about------------ */
@@ -150,7 +151,6 @@ nav ul li :first-child a{
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     justify-items: center;
-    text-align: center;
 }
 .about-col-1{
     flex-basis: 35%;
@@ -181,12 +181,14 @@ nav ul li :first-child a{
 }
 #about .about-col-2 .sub-title{
     order: 0;
+    text-align: center;
 }
 #about .about-col-2 > p{
     order: 1;
 }
 #about .about-col-2 .tab-titles{
     order: 3;
+    width: 100%;
 }
 #about .about-col-2 .tab-content-container{
     order: 4;
