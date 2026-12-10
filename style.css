@@ -146,6 +146,12 @@ nav ul li :first-child a{
     justify-content: space-between;
     flex-wrap: wrap;
 }
+#about .row{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    text-align: center;
+}
 .about-col-1{
     flex-basis: 35%;
 
@@ -156,10 +162,34 @@ nav ul li :first-child a{
     border-radius: 15px;
     margin-bottom: 100px;
 }
+#about .about-col-1{
+    order: 2;
+    width: 100%;
+}
+#about .about-col-1 img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
 .about-col-2{
     flex-basis: 60%;
     
 
+}
+#about .about-col-2{
+    display: contents;
+}
+#about .about-col-2 .sub-title{
+    order: 0;
+}
+#about .about-col-2 > p{
+    order: 1;
+}
+#about .about-col-2 .tab-titles{
+    order: 3;
+}
+#about .about-col-2 .tab-content-container{
+    order: 4;
 }
 
 .sub-title{
@@ -175,6 +205,7 @@ nav ul li :first-child a{
 .tab-titles{
     display: flex;
     margin: 10px 0px 20px;
+    justify-content: center;
 
 }
 .tab-links{
@@ -1053,6 +1084,10 @@ nav.main-nav > #primary-navigation > li > a:focus-visible::after{
 
 @media only screen and (max-width: 600px){
     #header .header-text{
-        margin-top: 340px;
+        margin-top: 390px;
     }
+}
+
+p{
+    font-size: 15px !important;
 }
