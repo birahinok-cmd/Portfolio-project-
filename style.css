@@ -175,11 +175,10 @@ nav ul li :first-child a{
 .tab-titles{
     display: flex;
     margin: 10px 0px 20px;
-    justify-content: center;
-    gap: 50px;
 
 }
 .tab-links{
+    margin-right: 50px;
     font-size: 18px;
     font-weight: 400;
     cursor: pointer;
@@ -1056,9 +1055,5 @@ nav.main-nav > #primary-navigation > li > a:focus-visible::after{
 @media only screen and (max-width: 600px){
     #header .header-text{
         margin-top: 390px;
-    }
-
-    p{
-        font-size: 15px !important;
     }
 }
