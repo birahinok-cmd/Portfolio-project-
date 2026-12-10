@@ -634,15 +634,15 @@ img,
     }
 
     .explore-btn{
-        font-size: 12px;
+        font-size: 13px;
     }
 
     .header-text h1{
-        font-size: clamp(26px, 7vw, 30px);
+        font-size: clamp(28px, 7vw, 32px);
     }
 
     .header-text p{
-        font-size: 12px;
+        font-size: 13px;
         max-width: 430px;
     }
 
@@ -778,7 +778,7 @@ img,
     }
 
     .header-text h1{
-        font-size: 24px;
+        font-size: 26px;
     }
 
     .header-text h1 br{
@@ -796,6 +796,10 @@ img,
     .services-list div,
     .layer p{
         font-size: 11px;
+    }
+
+    .header-text p{
+        font-size: 14px;
     }
 
     .tab-links{
@@ -1049,6 +1053,6 @@ nav.main-nav > #primary-navigation > li > a:focus-visible::after{
 
 @media only screen and (max-width: 600px){
     #header .header-text{
-        margin-top: 300px;
+        margin-top: 340px;
     }
 }
