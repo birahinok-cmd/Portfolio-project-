@@ -159,8 +159,10 @@ nav ul li :first-child a{
 }
 .about-col-2{
     flex-basis: 60%;
-    
+}
 
+.about-col-2 p{
+    font-size: 16px;
 }
 .sub-title{
       
@@ -563,7 +565,7 @@ img,
 
     .about-col-2 p,
     .contact-left p{
-        font-size: 14px;
+        font-size: 15px;
         line-height: 1.65;
     }
 
@@ -656,7 +658,7 @@ img,
 
     .about-col-2 p,
     .contact-left p{
-        font-size: 12px;
+        font-size: 15px;
         line-height: 1.55;
     }
 
@@ -791,12 +793,15 @@ img,
     }
 
     .header-text p,
-    .about-col-2 p,
     .contact-left p,
     .tab-contents ul li,
     .services-list div,
     .layer p{
         font-size: 11px;
+    }
+
+    .about-col-2 p{
+        font-size: 15px;
     }
 
     .header-text p{
