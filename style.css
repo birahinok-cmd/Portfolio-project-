@@ -1056,4 +1056,12 @@ nav.main-nav > #primary-navigation > li > a:focus-visible::after{
     #header .header-text{
         margin-top: 390px;
     }
+
+    p{
+        font-size: 15px;
+    }
+
+    #about .tab-content-container{
+        text-align: left;
+    }
 }
